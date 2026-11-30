@@ -234,10 +234,92 @@ public class Main {
         //should display the count of positive, negative and zeros entered (End loop use -1 ,
         //Don’t count -1)
 
+nt positive = 0;
+int negative = 0;
+int zero = 0;
+
+int number_q15 = input.nextInt();
+
+while (number_q15 != -1) {
+    if (number_q15 > 0) {
+        positive++;
+    } else if (number_q15 < 0) {
+        negative++;
+    } else {
+        zero++;
+    }
+    number_q15 = input.nextInt();
+}
+
+System.out.println(positive + " positives");
+System.out.println(zero + " zero");
+System.out.println(negative + " negatives");
+
+
+
+
+
+
+
+      
+
         // Q16 : Write a program that prompts the user to input an integer and then outputs the
 //number with the digits reversed.
 
-        //
+
+
+
+
+System.out.print("Enter a number: ");
+int number_q16 = input.nextInt();
+int reversed = 0;
+
+while (number_q16 != 0) {
+    int digit = number_q16 % 10;
+    reversed = reversed * 10 + digit;
+    number_q16 = number_q16 / 10;
+}
+
+System.out.println(reversed);
+
+
+
+
+
+
+
+
+    // 17 : 
+      System.out.print("enter the number : ");
+int number_q17 = input.nextInt();
+int large = number_q17;
+int small = number_q17;
+
+System.out.print("Do you want to continue? (y/n): ");
+String answer = input.next();
+
+while (answer.equals("y")) {
+    System.out.print("enter the number : ");
+    number_q17 = input.nextInt();
+
+    if (number_q17 > large) {
+        large = number_q17;
+    }
+    if (number_q17 < small) {
+        small = number_q17;
+    }
+
+    System.out.print("Do you want to continue? (y/n): ");
+    answer = input.next();
+}
+
+System.out.println("the large number : " + large);
+System.out.println("the small number : " + small);
+
+
+
+
+      
 
 
         // Q18 :  Determine and print the number of times the character ‘a’ appears in the input
